@@ -1,4 +1,4 @@
-# 📚 DicoWeb – Dictionnaire en ligne
+# 📚 Dictio_Web – Dictionnaire en ligne
 
 ## 📝 Présentation
 DicoWeb est une application web simple et intuitive développée uniquement avec **HTML, CSS et JavaScript**.  

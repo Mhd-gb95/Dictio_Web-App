@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dictionnaire Élégant</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Dictionnaire Élégant</h1>
+      <div class="search-bar">
+        <input type="text" id="searchInput" placeholder="Entrez un mot...">
+        <button id="searchBtn">🔍</button>
+      </div>
+    </header>
+
+    <section class="card">
+      <h2 id="word">Mot</h2>
+      <div class="infos">
+      <p id="phonetic" class="phonetic">/prononciation/</p> <button id="playBtn">▶️</button>
+      </div>
+      <p class="part-of-speech">Nom</p>
+      <h3>Définitions</h3>
+      <ul id="definitions">
+        <li>Définition 1...</li>
+        <li>Définition 2...</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>&copy; 2025 Dictionnaire Élégant</p>
+    </footer>
+  </div>
+  <script src="scripts.js"></script>
+</body>
+</html>
